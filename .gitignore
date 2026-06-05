@@ -1,0 +1,13 @@
+# IDEs
+.idea/
+.vscode/
+
+# Python (Desktop)
+__pycache__/
+*.pyc
+
+# Flutter / Dart (Mobile)
+/Mobile/build/
+/Mobile/.dart_tool/
+/Mobile/android/.gradle/
+/Mobile/ios/Pods/
