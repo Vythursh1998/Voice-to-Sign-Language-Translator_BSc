@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "580846201626",
+    "project_id": "voice-to-sign-translator",
+    "storage_bucket": "voice-to-sign-translator.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:580846201626:android:8662978ad6a981aa265aa3",
+        "android_client_info": {
+          "package_name": "com.example.fyp_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "580846201626-mpm4tqv8kekov88vngakhsgjncu9qnrj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4UB-v6H3hdWgJR449hnr6GnNyi9tFtGs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "580846201626-mpm4tqv8kekov88vngakhsgjncu9qnrj.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
